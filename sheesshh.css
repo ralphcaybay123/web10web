@@ -1,0 +1,34 @@
+ body {
+     display: flex;
+ }
+
+ h1 {
+     color: brown
+ }
+
+ .title {
+     color: pink
+ }
+
+ div {
+     width: 300px;
+     border: 1px solid black;
+     padding: 10px;
+     margin: 10px;
+    
+
+ }
+
+ .container1 {
+    
+     background-color: antiquewhite;
+ }
+
+ .container2 {
+     background-color: blanchedalmond
+ }
+
+ .container1 p {
+     color: aqua;
+
+ }
