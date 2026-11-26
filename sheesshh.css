@@ -1,5 +1,5 @@
  body {
-     display: flex;
+     display: inline-block;
  }
 
  h1 {
@@ -15,7 +15,7 @@
      border: 1px solid black;
      padding: 10px;
      margin: 10px;
-    
+     display: inline-block;
 
  }
 
@@ -32,3 +32,15 @@
      color: aqua;
 
  }
+ count2{
+
+ }
+ .container2:hover
+ {
+    background-color: rgb(41, 185, 149);
+    color: blueviolet;
+    cursor: grab;
+    border-radius: 50px;
+ }
+
+    
