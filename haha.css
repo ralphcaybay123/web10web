@@ -1,34 +1,18 @@
-.favorites-container {
-  display: grid;
-  grid-template-columns: repeat(6, 1fr); /* Forces all 6 cards into 1 row */
-  gap: 16px;                             /* Slightly smaller gap to fit all 6 nicely */
-  max-width: 1400px;                     /* Widen the container so cards have breathing room */
-  margin: 0 auto;
-  padding: 0 20px;
+.card-image-wrapper {
+  height: 140px; /* Slightly shorter to match narrower card width */
 }
 
-/* Optional: Make it responsive on smaller screens so they don't get too narrow */
-@media (max-width: 1100px) {
-  .favorites-container {
-    grid-template-columns: repeat(3, 1fr);
-  }
+.card-content {
+  padding: 16px;
 }
 
-@media (max-width: 650px) {
-  .favorites-container {
-    grid-template-columns: 1fr;
-  }
-}.favorites-container {
-  display: flex;
-  flex-wrap: nowrap;      /* Keeps all 6 items on a single line */
-  justify-content: center;
-  gap: 16px;
-  max-width: 1400px;
-  margin: 0 auto;
-  padding: 0 20px;
+.card-title {
+  font-size: 1.1rem;
+  margin-bottom: 8px;
 }
 
-.favorite-card {
-  flex: 1;                /* Makes all 6 cards equal width */
-  min-width: 0;           /* Prevents text/images from forcing the card wider */
+.card-text {
+  font-size: 0.85rem;
+  line-height: 1.5;
+  text-align: left; /* Prevents awkward gaps in narrow columns */
 }
