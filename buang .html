@@ -1,0 +1,192 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facebook Login</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #e9ebf5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .login-container {
+            background-color: #f5f6ff;
+            width: 520px;
+            padding: 35px 45px;
+            border-radius: 15px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.3);
+            text-align: center;
+        }
+
+        .logo {
+            width: 80px;
+            height: 80px;
+            background-color: #0866ff;
+            color: white;
+            border-radius: 50%;
+            font-size: 75px;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: auto;
+        }
+
+        h2 {
+            color: #0645ad;
+            margin: 12px 0 40px;
+            font-size: 25px;
+        }
+
+        .input-group {
+            text-align: left;
+            margin-bottom: 18px;
+        }
+
+        label {
+            display: block;
+            font-size: 18px;
+            margin-bottom: 5px;
+            color: #333;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #333;
+            border-radius: 12px;
+            outline: none;
+            font-size: 16px;
+        }
+
+        input:focus {
+            border-color: #0866ff;
+        }
+
+        button {
+            width: 210px;
+            padding: 14px;
+            margin-top: 10px;
+            background-color: #0866ff;
+            color: white;
+            border: none;
+            border-radius: 20px;
+            font-size: 19px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #0754d1;
+        }
+
+        .forgot {
+            display: block;
+            margin-top: 25px;
+            color: #344b85;
+        }
+
+        #message {
+            margin-top: 18px;
+            font-size: 15px;
+            font-weight: bold;
+        }
+
+        .success {
+            color: green;
+        }
+
+        .error {
+            color: red;
+        }
+
+        @media (max-width: 600px) {
+            .login-container {
+                width: 90%;
+                padding: 30px 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="login-container">
+
+        <div class="logo">f</div>
+
+        <h2>Log In</h2>
+
+        <form onsubmit="login(event)">
+
+            <div class="input-group">
+                <label>Username/Email</label>
+                <input type="text" id="username" required>
+            </div>
+
+            <div class="input-group">
+                <label>Password</label>
+                <input type="password" id="password" required>
+            </div>
+
+            <button type="submit">Log In</button>
+
+            <a href="#" class="forgot"
+               onclick="alert('Please contact your administrator to reset your password.'); return false;">
+                Forget Password?
+            </a>
+
+            <p id="message"></p>
+
+        </form>
+
+    </div>
+
+    <script>
+
+        function login(event) {
+            event.preventDefault();
+
+            const username =
+                document.getElementById("username").value;
+
+            const password =
+                document.getElementById("password").value;
+
+            const message =
+                document.getElementById("message");
+
+            if (username === "ralphcaybay" &&
+                password === "123456") {
+
+                message.textContent = "Login Successful! Welcome!";
+                message.className = "success";
+
+                alert("Login Successful! Welcome, ralphcaybay!");
+
+            } else {
+
+                message.textContent =
+                    "Incorrect username or password!";
+
+                message.className = "error";
+
+            }
+        }
+
+    </script>
+
+</body>
+</html>
